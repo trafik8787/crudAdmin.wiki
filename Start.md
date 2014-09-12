@@ -1,4 +1,5 @@
-`class Controller_Test extends Controller {
+`
+class Controller_Test extends Controller {
 
     public function action_index() {
 
