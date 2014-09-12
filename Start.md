@@ -1,4 +1,7 @@
+
+***
 `
+
 class Controller_Test extends Controller {
 
     public function action_index() {
@@ -13,4 +16,5 @@ class Controller_Test extends Controller {
     }
 
 }
+
 `
