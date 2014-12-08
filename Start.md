@@ -5,8 +5,11 @@
 >         $this->response->body(self::asd()->render());
 >     }
 
+
 >     public static  function asd () {
 >         $crud = new Cruds;
 >         $crud->load_table('table');
 >     }
 >  }
+
+Для начала роботы требуется базовые настройки. Это создание объекта класса и определение таблицы в нашем случае table.
