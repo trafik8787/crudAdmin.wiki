@@ -14,4 +14,4 @@
 
 Для начала роботы требуется базовые настройки. Это создание объекта класса и определение таблицы в нашем случае table. Создание объекта класса должно находится в статическом методе, название произвольное. И непосредственно вывод self::asd()->render(). См. Пример выше.
 
-Для совместимости c Kohana 3.3.x требуется изменить папки Controller и Model сделать их с большой буквы так же заменить в файле modules\crud\classes\Controller\Ajax.php строку `$this->response->check_cache(sha1($this->request->uri()).filemtime($file), $this->request);` на `$this->check_cache(sha1($this->request->uri()).filemtime($file), $this->request); `
+Для совместимости c Kohana 3.3.x требуется изменить папки Controller и Model сделать их с большой буквы и файлы в них, так же заменить в файле modules\crud\classes\Controller\Ajax.php строку `$this->response->check_cache(sha1($this->request->uri()).filemtime($file), $this->request);` на `$this->check_cache(sha1($this->request->uri()).filemtime($file), $this->request); `
